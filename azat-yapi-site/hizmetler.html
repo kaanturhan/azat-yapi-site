@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AZAT YAPI - Hizmetler</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="hizmetler.css">
+</head>
+<body>
+  <!-- Header / Menü -->
+   <header class="site-header">
+    <div class="logo-area">
+      <a href="index.html">
+      <img src="images/logo.png" alt="Azat Yapı Logo" class="logo">
+      </a>
+      <h1>AZAT YAPI</h1>
+    </div>
+    
+    <div class="menu-toggle">☰</div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="hizmetler.html">Hizmetler</a></li>
+        <li><a href="filo.html">Filo</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Ana içerik -->
+  <main>
+  <section id="hizmetler">
+    <h2>Hizmetlerimiz</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>Beton Pompa Hizmeti</h3>
+        <p>Modern araçlarımızla hızlı ve güvenli beton pompalama.</p>
+      </div>
+      <div class="service-card">
+        <h3>Şantiye Yönetimi</h3>
+        <p>Profesyonel ekiplerle şantiye süreçlerinin tam kontrolü.</p>
+      </div>
+      <div class="service-card">
+        <h3>Proje Danışmanlığı</h3>
+        <p>Uzman kadromuzla projelerinizi en verimli şekilde yönetin.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>© 2025 AZAT YAPI – Tüm Hakları Saklıdır.</p>
+    <div class="icons">
+      <i class="fas fa-phone"></i>
+      <i class="fas fa-envelope"></i>
+      <i class="fas fa-map-marker-alt"></i>
+    </div>
+  </footer>
+  <!-- Scroll-top butonu -->
+  <button class="scroll-top" onclick="window.scrollTo({top:0, behavior:'smooth'});">↑</button>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <script>
+        const scrollBtn = document.querySelector('.scroll-top');
+        window.addEventListener('scroll', () => {
+        if (window.scrollY > 200) {
+          scrollBtn.style.display = 'block';
+        } else {
+          scrollBtn.style.display = 'none';
+      }
+      });
+  </script>
+
+  <script>
+        document.addEventListener("DOMContentLoaded", function () {
+          const toggle = document.querySelector(".menu-toggle");
+          const navList = document.querySelector(".main-nav ul");
+
+          if (!toggle || !navList) {
+            console.log("menu-toggle veya .main-nav ul bulunamadı");
+            return;
+          }
+
+          toggle.addEventListener("click", function () {
+              navList.classList.toggle("active");
+          });
+        });
+  </script>
+
+</body>
+</html>

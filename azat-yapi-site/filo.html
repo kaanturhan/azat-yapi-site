@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AZAT YAPI – Filo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="filo.css">
+</head>
+<body>
+
+  <!-- HEADER / MENÜ -->
+  <header class="site-header">
+    <div class="logo-area">
+      <a href="index.html">
+      <img src="images/logo.png" alt="Azat Yapı Logo" class="logo">
+      </a>
+      <h1>AZAT YAPI</h1>
+    </div>
+    <div class="menu-toggle">☰</div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="hizmetler.html">Hizmetler</a></li>
+        <li><a href="filo.html">Filo</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- FİLO BÖLÜMÜ -->
+ <section id="filo">
+  <h2>Filo</h2>
+
+  <!-- Videolar Bloku -->
+  <div class="filo-videos">
+    <video controls>
+      <source src="videos/filo1.mp4" type="video/mp4">
+      Tarayıcınız video oynatmayı desteklemiyor.
+    </video>
+    <video controls>
+      <source src="videos/filo2.mp4" type="video/mp4">
+      Tarayıcınız video oynatmayı desteklemiyor.
+    </video>
+    <video controls>
+      <source src="videos/filo3.mp4" type="video/mp4">
+      Tarayıcınız video oynatmayı desteklemiyor.
+    </video>
+  </div>
+
+  <!-- Resimler Bloku -->
+  <div class="filo-images">
+    <a href="images/arac3.jpeg" target="_blank">
+      <img src="images/arac3.jpeg" alt="Beton Pompa 1">
+    </a>
+    <a href="images/arac4.jpeg" target="_blank">
+      <img src="images/arac4.jpeg" alt="Beton Pompa 2">
+    </a>
+    <a href="images/arac5.jpeg" target="_blank">
+      <img src="images/arac5.jpeg" alt="Beton Pompa 3">
+    </a>
+  </div>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+      <p>© 2025 AZAT YAPI – Tüm Hakları Saklıdır.</p>
+        <div class="icons">
+          <i class="fas fa-phone"></i>
+          <i class="fas fa-envelope"></i>
+          <i class="fas fa-map-marker-alt"></i>
+      </div>
+  </footer>
+
+  <!-- Scroll-top butonu -->
+    <button class="scroll-top" onclick="window.scrollTo({top:0, behavior:'smooth'});">↑</button>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- JS -->
+  <script>
+        const scrollBtn = document.querySelector('.scroll-top');
+        window.addEventListener('scroll', () => {
+        if (window.scrollY > 200) {
+          scrollBtn.style.display = 'block';
+        } else {
+          scrollBtn.style.display = 'none';
+      }
+      });
+  </script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const toggle = document.querySelector(".menu-toggle");
+      const navList = document.querySelector(".main-nav ul");
+
+      toggle.addEventListener("click", function () {
+        navList.classList.toggle("active");
+        toggle.textContent = navList.classList.contains("active") ? "✖" : "☰";
+      });
+    });
+  </script>
+
+</body>
+</html>

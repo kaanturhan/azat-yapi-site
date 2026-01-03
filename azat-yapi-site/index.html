@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>AZAT YAPI - Beton Pompası</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <link rel="stylesheet" href="style.css">
+    <!-- ÜST MENÜ / HEADER -->
+    <header class="site-header">
+        <div class="logo-area">
+            <a href="index.html">
+            <img src="images/logo.png" alt="Azat Yapı Logo" class="logo">
+            </a>
+            <div class="logo-text">
+                <h1>AZAT YAPI</h1>
+                <span>Beton Pompası</span>
+            </div>
+        </div>
+          <!-- HAMBURGER İKON -->
+        <div class="menu-toggle">☰</div>          
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#">Ana Sayfa</a></li>
+                <li><a href="hizmetler.html">Hizmetler</a></li>
+                <li><a href="filo.html">Filo</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO BÖLÜMÜ -->
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Profesyonel Beton Pompalama</h2>
+            <p>AZAT YAPI olarak, zamanında teslimat, güvenilir ekip ve bakımlı araç filomuzla hizmetinizdeyiz.</p>
+            <a href="https://wa.me/905453464973" target="_blank" class="btn teklif-btn">Teklif Al</a>
+        </div>
+        <div class="hero-image">
+            <div class="hero-image">
+                <img src="images/arac1.jpg" alt="Beton Pompası" class="hero-truck">
+            </div>
+        </div>
+
+    </section>
+
+    <!-- HİZMETLER -->
+    <section id="hizmetler" class="section">
+        <h3>Hizmetlerimiz</h3>
+       <div class="card service-card">
+            <div class="icon">🚧</div>
+                <h4>Beton Pompası Hizmeti</h4>
+                <p>Şantiyenize uygun kapasitelerde sabit beton pompaları ile güvenilir pompalama hizmeti.</p>
+            </div>
+
+            <div class="card service-card">
+                <div class="icon">🏗️</div>
+                    <h4>Proje Bazlı Çözümler</h4>
+                    <p>Büyük ölçekli projeler için özel planlama, fiyatlandırma ve lojistik desteği.</p>
+            </div>
+
+    </section>
+    <section class="premium-dar-sokak">
+    <div class="premium-container">
+
+        <div class="premium-left">
+            <ul>
+                <li>✅ Mini pompalarla dar sokaklara erişim</li>
+                <li>✅ Temiz ve hızlı beton döküm uygulaması</li>
+                <li>✅ Her projeye özel çözüm üretme</li>
+                <li>✅ Ulaşılması zor alanlarda profesyonel ekip</li>
+            </ul>
+        </div>
+
+        <div class="premium-right">
+            <h2>🏗 Dar Sokakların Çözüm Ortağı</h2>
+            <p>Aracın, mikserin giremediği dar sokak, avlu veya erişimi zor alanlar artık sorun değil. Kompakt beton pompalarımızla betonu istediğiniz noktaya güvenle ulaştırıyoruz.</p>
+
+            <p>💡 Erişimi zor alanlar projenizin zayıf halkası olmak zorunda değil. Kaliteden ödün vermeden, işçilik maliyetlerini düşürün.</p>
+        </div>
+
+    </div>
+</section>
+
+    <!-- ARAÇ FİLOSU -->
+    <section id="filo" class="section section-alt">
+        <h3>Araç Filomuz</h3>
+        <div class="cards">
+            <div class="card">
+                <div class="card">
+                <img src="images/filo-gece.jpg" alt="Gece Şantiye Görseli" class="filo-image">
+                <h4>CIFA PC907/612 Sabit Beton Pompası</h4>
+                <p>Şantiyelerde verimli pompalama için güçlü ve güvenilir ekipman.</p>
+                <p><strong>İletişim:</strong> 0545 346 49 73 - 0536 231 72 13</p>
+            </div>
+            <!-- Diğer araçlar geldikçe buraya yeni kartlar ekleyeceğiz -->
+        </div>
+    </section>
+
+    <!-- İLETİŞİM -->
+    <section id="iletisim" class="section">
+        <h3>İletişim</h3>
+        <p>Hizmet talepleriniz ve sorularınız için bizimle iletişime geçin.</p>
+        <ul class="contact-list">
+            <li><strong>Telefon:</strong> 0545 346 49 73</li>
+            <li><strong>Telefon:</strong> 0536 231 72 13</li>
+            <li><strong>E-posta:</strong> azatyapi.37@gmail.com</li>
+        </ul>
+    </section>
+
+    <footer class="site-footer">
+        <p>© 2025 AZAT YAPI – Tüm Hakları Saklıdır.</p>
+        <div class="icons">
+            <i class="fas fa-phone"></i>
+            <i class="fas fa-envelope"></i>
+            <i class="fas fa-map-marker-alt"></i>
+        </div>
+    </footer>
+
+    <!-- Scroll-top butonu -->
+    <button class="scroll-top" onclick="window.scrollTo({top:0, behavior:'smooth'});">↑</button>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+    <script>
+        const scrollBtn = document.querySelector('.scroll-top');
+        window.addEventListener('scroll', () => {
+        if (window.scrollY > 200) {
+            scrollBtn.style.display = 'block';
+        } else {
+            scrollBtn.style.display = 'none';
+        }
+        });
+    </script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const toggle = document.querySelector(".menu-toggle");
+            const navList = document.querySelector(".main-nav ul");
+
+            if (!toggle || !navList) {
+                console.log("menu-toggle veya .main-nav ul bulunamadı");
+                return;
+            }
+
+            toggle.addEventListener("click", function () {
+                navList.classList.toggle("active");
+            });
+        });
+    </script>
+
+
+</body>
+</html>

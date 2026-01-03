@@ -1,0 +1,58 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1; /* içerik alanı esner */
+}
+
+.site-footer {
+  background-color: #0d2a4d;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+}
+.navbar ul {
+  list-style: none;       /* madde işaretlerini kaldırır */
+  display: flex;          /* linkleri yan yana dizer */
+  justify-content: center;/* ortalar */
+  gap: 20px;              /* aralarına boşluk koyar */
+}
+
+.navbar ul a {
+  text-decoration: none;  /* alt çizgiyi kaldırır */
+  color: #333;            /* yazı rengi */
+  font-weight: 500;       /* kalınlık */
+}
+
+
+/* Menü linkleri için hover efekti */
+.navbar ul a:hover {
+  color: #ffd700;
+  border-bottom: 2px solid #ffd700;
+}
+
+/* Logo için hover efekti yok */
+.logo a:hover {
+  color: inherit;   /* rengini değiştirme */
+  border: none;     /* alt çizgi olmasın */
+}
+.service-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px); /* kartı hafif yukarı kaldırır */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2); /* gölgeyi büyütür */
+}
+.service-card:hover {
+  transform: translateY(-5px) scale(1.03);
+}
+

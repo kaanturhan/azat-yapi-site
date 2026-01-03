@@ -1,0 +1,40 @@
+/* Genel ayarlar */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* Navbar mobil */
+.navbar ul {
+  flex-wrap: wrap; /* dar ekranda satır kırılabilir */
+}
+
+.navbar li {
+  margin: 10px;
+}
+
+/* Mobil uyum: 768px ve altı */
+@media (max-width: 768px) {
+  /* Videolar ve resimler tek sütun */
+  .filo-videos,
+  .filo-images {
+    grid-template-columns: 1fr; /* tek sütun */
+    padding: 0 10px; /* kenarlardan az boşluk */
+  }
+
+  /* Başlık mobilde biraz daha küçük */
+  #filo h2 {
+    font-size: 22px;
+    margin: 20px 0;
+  }
+
+  /* Navbar mobil */
+  .navbar ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .navbar li {
+    margin: 8px 0;
+  }
+}
